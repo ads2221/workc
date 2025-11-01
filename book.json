@@ -1,0 +1,42 @@
+{
+  "title": "DCA Bot Documentation",
+  "description": "Полная документация DCA Bot - Telegram бота для торговли на Solana",
+  "author": "DCA Bot Team",
+  "language": "ru",
+  "gitbook": "3.2.3",
+  "plugins": [
+    "-lunr",
+    "-search",
+    "search-plus",
+    "highlight",
+    "code",
+    "disqus",
+    "theme-default"
+  ],
+  "pluginsConfig": {
+    "search-plus": {
+      "cutCharacterCount": 200
+    },
+    "disqus": {
+      "shortName": "dca-bot-docs"
+    },
+    "fontSettings": {
+      "family": "Open Sans",
+      "size": 2
+    },
+    "theme-default": {
+      "showLevel": true
+    }
+  },
+  "styles": {
+    "website": "styles/website.css",
+    "ebook": "styles/ebook.css",
+    "pdf": "styles/pdf.css",
+    "mobi": "styles/mobi.css",
+    "epub": "styles/epub.css"
+  },
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  }
+}
